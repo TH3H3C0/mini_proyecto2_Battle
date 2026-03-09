@@ -1,0 +1,13 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+venv/
+.env/
+
+# IDE / Sistema
+.vscode/
+.DS_Store
+Thumbs.db

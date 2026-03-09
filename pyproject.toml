@@ -1,0 +1,26 @@
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokemon-battle"
+version = "0.1.0"
+description = "Aplicación de consola para batallas entre Pokémons usando OOP."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+]
+
+authors = [
+  {name="Estudiante", email="estudiante@correo.com"}
+]
+
+[project.scripts]
+pokemon-battle = "pokemon_battle.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: pokemon-battle
+Version: 0.1.0
+Summary: Aplicación de consola para batallas entre Pokémons usando OOP.
+Author-email: Estudiante <estudiante@correo.com>
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
